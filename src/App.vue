@@ -1,10 +1,11 @@
 <script setup>
 import { ref } from "vue"
 import Ceas from "./Ceas.vue"
+import TaskList from "./TaskList.vue"
 
 const CREDENTIALS = {
-    email: "radu.crisan@emanuel.ro",
-    password: "123456",
+    email: "admin@emanuel.ro",
+    password: "1234",
 }
 
 const title = "Task List"
@@ -84,6 +85,7 @@ function validation() {
         </form>
         <div v-else>
             <Ceas />
+            <TaskList />
             <br />
             <button @click="isAuthenticate = false" class="w-full rounded-lg bg-brand py-2 font-semibold text-white">
                 Iesire
